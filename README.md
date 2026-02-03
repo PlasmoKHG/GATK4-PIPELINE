@@ -1,0 +1,2 @@
+# GATK4-PIPELINE
+GATK-Plasmodium-NGS
